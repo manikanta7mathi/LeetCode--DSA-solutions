@@ -9,8 +9,7 @@ public:
             int comp = target-nums[i];
             if(mpp.find(comp) != mpp.end())
             {
-                ans.push_back(mpp[comp]);
-                ans.push_back(i);
+                return {mpp[comp],i};
             }
             mpp[nums[i]] = i;
         }

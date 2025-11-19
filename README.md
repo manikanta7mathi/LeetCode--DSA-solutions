@@ -9,11 +9,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0075-sort-colors) |
+| [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |
 ## Two Pointers
 |  |
 | ------- |
 | [0015-3sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0075-sort-colors) |
+| [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
 |  |
 | ------- |
@@ -23,4 +25,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0001-two-sum) |
+## Binary Search
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->

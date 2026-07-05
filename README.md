@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0506-relative-ranks) |
 | [0661-image-smoother](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0661-image-smoother) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
+| [0806-number-of-lines-to-write-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0806-number-of-lines-to-write-string) |
 | [0860-lemonade-change](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0860-lemonade-change) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
 | [1046-last-stone-weight](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1046-last-stone-weight) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0049-group-anagrams) |
+| [0806-number-of-lines-to-write-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0806-number-of-lines-to-write-string) |
 ## Union Find
 |  |
 | ------- |

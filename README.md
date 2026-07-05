@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0661-image-smoother](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0661-image-smoother) |
 | [0860-lemonade-change](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0860-lemonade-change) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
+| [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 ## Two Pointers
 |  |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0661-image-smoother](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0661-image-smoother) |
+| [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0152-maximum-product-subarray) |
+| [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
 ## Divide and Conquer
 |  |
 | ------- |

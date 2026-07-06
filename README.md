@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
 | [0454-4sum-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0454-4sum-ii) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
+| [3941-password-strength](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3941-password-strength) |
 ## Binary Search
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0049-group-anagrams) |
 | [0806-number-of-lines-to-write-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0806-number-of-lines-to-write-string) |
+| [3941-password-strength](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3941-password-strength) |
 ## Union Find
 |  |
 | ------- |

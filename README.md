@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0055-jump-game) |
+| [0073-set-matrix-zeroes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
 | [0454-4sum-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0454-4sum-ii) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0498-diagonal-traverse](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0498-diagonal-traverse) |
 | [0661-image-smoother](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0661-image-smoother) |

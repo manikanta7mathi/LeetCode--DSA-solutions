@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0860-lemonade-change) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
 | [1046-last-stone-weight](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1046-last-stone-weight) |
+| [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
 | [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0455-assign-cookies](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0455-assign-cookies) |
+| [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Sorting
 |  |
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
 | [0455-assign-cookies](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0506-relative-ranks) |
+| [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
 ## Hash Table
 |  |
 | ------- |
@@ -93,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
+| [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
 | [2601-prime-subtraction-operation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2601-prime-subtraction-operation) |
 ## Bit Manipulation
 |  |

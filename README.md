@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0253-meeting-rooms-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0253-meeting-rooms-ii) |
 | [0283-move-zeroes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0455-assign-cookies](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0455-assign-cookies) |
 | [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
 | [0252-meeting-rooms](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0252-meeting-rooms) |
 | [0253-meeting-rooms-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0253-meeting-rooms-ii) |
+| [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0506-relative-ranks) |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0253-meeting-rooms-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0253-meeting-rooms-ii) |
+| [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0506-relative-ranks](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0506-relative-ranks) |
 | [1046-last-stone-weight](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1046-last-stone-weight) |
 ## Design
@@ -203,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0170-two-sum-iii-data-structure-design](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0170-two-sum-iii-data-structure-design) |
 | [0281-zigzag-iterator](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0281-zigzag-iterator) |
 | [0284-peeking-iterator](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0284-peeking-iterator) |
+| [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
 ## Iterator
 |  |
 | ------- |
@@ -287,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0170-two-sum-iii-data-structure-design](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0170-two-sum-iii-data-structure-design) |
+| [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
 ## Graph Theory
 |  |
 | ------- |

@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2601-prime-subtraction-operation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2601-prime-subtraction-operation) |
 | [3044-most-frequent-prime](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3044-most-frequent-prime) |
 | [3101-count-alternating-subarrays](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3101-count-alternating-subarrays) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0455-assign-cookies) |
 | [0696-count-binary-substrings](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0696-count-binary-substrings) |
 | [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2563-count-the-number-of-fair-pairs) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Sorting
 |  |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0455-assign-cookies) |
 | [0506-relative-ranks](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0506-relative-ranks) |
 | [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2563-count-the-number-of-fair-pairs) |
 ## Hash Table
 |  |
 | ------- |
@@ -116,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
 | [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
+| [2563-count-the-number-of-fair-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2601-prime-subtraction-operation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2601-prime-subtraction-operation) |
 ## Bit Manipulation
 |  |

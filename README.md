@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0454-4sum-ii) |
 | [0455-assign-cookies](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0455-assign-cookies) |
 | [0477-total-hamming-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0477-total-hamming-distance) |
+| [0496-next-greater-element-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0498-diagonal-traverse) |
 | [0506-relative-ranks](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0506-relative-ranks) |
 | [0661-image-smoother](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0661-image-smoother) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0170-two-sum-iii-data-structure-design](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0170-two-sum-iii-data-structure-design) |
 | [0266-palindrome-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0266-palindrome-permutation) |
 | [0454-4sum-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0454-4sum-ii) |
+| [0496-next-greater-element-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0496-next-greater-element-i) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
@@ -342,4 +344,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2185-counting-words-with-a-given-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->

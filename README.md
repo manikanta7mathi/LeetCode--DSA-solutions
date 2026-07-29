@@ -290,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0077-combinations](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0077-combinations) |
+| [0254-factor-combinations](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0254-factor-combinations) |
 ## Simulation
 |  |
 | ------- |

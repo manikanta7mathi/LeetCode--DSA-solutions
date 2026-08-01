@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0283-move-zeroes) |
 | [0284-peeking-iterator](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0284-peeking-iterator) |
 | [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0305-number-of-islands-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0305-number-of-islands-ii) |
 | [0307-range-sum-query-mutable](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0307-range-sum-query-mutable) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0454-4sum-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0454-4sum-ii) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
 | [0170-two-sum-iii-data-structure-design](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0170-two-sum-iii-data-structure-design) |
 | [0266-palindrome-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0266-palindrome-permutation) |
+| [0305-number-of-islands-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0305-number-of-islands-ii) |
 | [0454-4sum-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0454-4sum-ii) |
 | [0496-next-greater-element-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0496-next-greater-element-i) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
@@ -372,4 +374,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
+| [0305-number-of-islands-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0305-number-of-islands-ii) |
 <!---LeetCode Topics End-->

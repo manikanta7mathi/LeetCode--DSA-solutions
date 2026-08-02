@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0953-verifying-an-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3144-minimum-substring-partition-of-equal-character-frequency) |
 | [3491-phone-number-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3491-phone-number-prefix) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0477-total-hamming-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0477-total-hamming-distance) |
 | [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
 | [1492-the-kth-factor-of-n](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1492-the-kth-factor-of-n) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2543-check-if-point-is-reachable](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2543-check-if-point-is-reachable) |
@@ -389,5 +391,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1176-diet-plan-performance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1176-diet-plan-performance) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3364-minimum-positive-sum-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3364-minimum-positive-sum-subarray) |
 <!---LeetCode Topics End-->

@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 | [0806-number-of-lines-to-write-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0806-number-of-lines-to-write-string) |
 | [0860-lemonade-change](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0860-lemonade-change) |
+| [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
 | [0953-verifying-an-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1046-last-stone-weight](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1046-last-stone-weight) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0189-rotate-array) |
 | [0477-total-hamming-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0477-total-hamming-distance) |
+| [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
 | [1492-the-kth-factor-of-n](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1492-the-kth-factor-of-n) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0152-maximum-product-subarray) |
+| [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
 | [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
 | [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3144-minimum-substring-partition-of-equal-character-frequency) |
 ## Divide and Conquer
@@ -375,4 +378,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
 | [0305-number-of-islands-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0305-number-of-islands-ii) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->

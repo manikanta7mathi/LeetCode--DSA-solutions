@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0860-lemonade-change) |
 | [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
+| [0908-smallest-range-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0908-smallest-range-i) |
 | [0953-verifying-an-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1018-binary-prefix-divisible-by-5](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1018-binary-prefix-divisible-by-5) |
 | [1046-last-stone-weight](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1046-last-stone-weight) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0189-rotate-array) |
 | [0477-total-hamming-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0477-total-hamming-distance) |
 | [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
+| [0908-smallest-range-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0908-smallest-range-i) |
 | [1492-the-kth-factor-of-n](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1492-the-kth-factor-of-n) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |

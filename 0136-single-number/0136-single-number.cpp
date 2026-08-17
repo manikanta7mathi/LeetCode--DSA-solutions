@@ -2,9 +2,9 @@ class Solution {
 public:
     int singleNumber(vector<int>& nums) {
         int x = 0;
-        for(int i=0;i<nums.size();i++)
+        for(int y : nums)
         {
-            x = x^nums[i];
+            x ^= y;
         }
         return x;
     }

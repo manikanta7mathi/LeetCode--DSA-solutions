@@ -1,36 +1,36 @@
 class Solution {
 public:
     vector<vector<int>> fourSum(vector<int>& nums, int target) {
-        vector<vector<int>>ans;
+        vector<vector<int>> ans;
         int n = nums.size();
-        sort(nums.begin(),nums.end());
-        for(int i=0;i<n-3;i++)
+        sort(nums.begin(), nums.end());
+        for(int a = 0; a < n-3; a++)
         {
-            if(i>0 && nums[i] == nums[i-1]) continue;
-            for(int j=i+1;j<n-2;j++)
+            if(a > 0 && nums[a] == nums[a-1]) continue;
+            for(int b = a+1; b < n-2; b++)
             {
-                if(j>i+1 && nums[j] == nums[j-1]) continue;
-                int p = j+1;
-                int q = n-1;
-                while(p<q)
+                if(b > a+1 && nums[b] == nums[b-1]) continue;
+                int c = b+1, d = n-1;
+                while(c < d)
                 {
-                    if((long long)nums[i]+(long long)nums[j]+(long long)nums[p]+(long long)nums[q] == (long long)target)
+                    long long sum = (long long)nums[a] + nums[b] + nums[c] + nums[d];
+                    if(sum == target)
                     {
-                        ans.push_back({nums[i],nums[j],nums[p],nums[q]});
-                        p++;
-                        q--;
-                        while(p<q && nums[p] == nums[p-1]) p++;
-                        while(p<q && nums[q] == nums[q+1]) q--;
+                        ans.push_back({nums[a], nums[b], nums[c], nums[d]});
+                        c++;
+                        d--;
+                        while(c < d && nums[c] == nums[c-1]) c++;
+                        while(c < d && nums[d] == nums[d+1]) d--; 
                     }
-                    else if((long long)nums[i]+(long long)nums[j]+(long long)nums[p]+(long long)nums[q] < (long long)target)
+                    else if(sum < target)
                     {
-                        p++;
+                        c++;
                     }
                     else
                     {
-                        q--;
+                        d--;
                     }
-                } 
+                }
             }
         }
         return ans;

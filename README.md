@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
 | [2543-check-if-point-is-reachable](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2543-check-if-point-is-reachable) |
 | [2601-prime-subtraction-operation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2601-prime-subtraction-operation) |
+| [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
 | [3044-most-frequent-prime](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3044-most-frequent-prime) |
 | [3101-count-alternating-subarrays](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3101-count-alternating-subarrays) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0152-maximum-product-subarray) |
 | [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
 | [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
+| [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
 | [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3144-minimum-substring-partition-of-equal-character-frequency) |
 ## Divide and Conquer
 |  |
@@ -429,4 +431,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
+## Combinatorics
+|  |
+| ------- |
+| [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
 <!---LeetCode Topics End-->

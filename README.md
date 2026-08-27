@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3101-count-alternating-subarrays](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3101-count-alternating-subarrays) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3869-count-fancy-numbers-in-a-range](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3869-count-fancy-numbers-in-a-range) |
 ## Matrix
 |  |
 | ------- |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
 | [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
 | [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3144-minimum-substring-partition-of-equal-character-frequency) |
+| [3869-count-fancy-numbers-in-a-range](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3869-count-fancy-numbers-in-a-range) |
 ## Divide and Conquer
 |  |
 | ------- |

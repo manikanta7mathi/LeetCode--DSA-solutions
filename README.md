@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0283-move-zeroes) |
 | [0284-peeking-iterator](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0284-peeking-iterator) |
 | [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0305-number-of-islands-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0305-number-of-islands-ii) |
 | [0307-range-sum-query-mutable](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0307-range-sum-query-mutable) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |
+| [0300-longest-increasing-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
 | [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0152-maximum-product-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0152-maximum-product-subarray) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0300-longest-increasing-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0845-longest-mountain-in-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
 | [1143-longest-common-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1143-longest-common-subsequence) |
@@ -451,4 +454,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1143-longest-common-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->

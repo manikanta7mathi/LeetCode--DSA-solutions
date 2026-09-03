@@ -1,0 +1,27 @@
+class Solution {
+public:
+    double myPow(double x, int n) {
+        if(n == 1) return x;
+        if(n == 0) return 1.0;
+        if(x == 0) return 0.0;
+        if(x == 1) return 1.0;
+
+        long long N = n;
+        if(N < 0)
+        {
+            N = -N;
+            x = 1/x;
+        }
+        double ans = 1.0;
+        while(N > 0)
+        {
+            if(N % 2)
+            {
+                ans *= x;
+            }
+            x *= x;
+            N /= 2;
+        }
+        return ans;
+    }
+};

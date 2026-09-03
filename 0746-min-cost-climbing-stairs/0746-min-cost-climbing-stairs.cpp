@@ -1,17 +1,15 @@
 class Solution {
-    int f(int i, vector<int>& cost, vector<int>& dp)
-    {
-        if(i >= cost.size()) return 0;
-        if(dp[i] != -1) return dp[i];
-        int c1 = cost[i] + f(i+1, cost, dp);
-        int c2 = INT_MAX;
-        if(i+2 <= cost.size()) c2 = cost[i] + f(i+2, cost, dp);
-        return dp[i] = min(c1, c2);
-    }
 public:
     int minCostClimbingStairs(vector<int>& cost) {
         int n = cost.size();
-        vector<int> dp(n, -1);
-        return min(f(0, cost, dp), f(1, cost, dp));
+        vector<int> dp(n+3, 0);
+        for(int i = n-1; i >= 0; i--)
+        {
+            int c1 = cost[i] + dp[i+1];
+            int c2 = INT_MAX;
+            if(i+2 <= n) c2 = cost[i] + dp[i+2];
+            dp[i] = min(c1, c2);
+        }
+        return min(dp[0], dp[1]);
     }
 };

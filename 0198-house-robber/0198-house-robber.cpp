@@ -10,7 +10,13 @@ class Solution {
 public:
     int rob(vector<int>& nums) {
         int n = nums.size();
-        vector<int> dp(n, -1);
-        return f(0,nums, dp);
+        vector<int> dp(n+2, 0);
+        for(int i = n-1; i >= 0; i--)
+        {
+            int not_take = dp[i+1];
+            int take = nums[i] + dp[i+2];
+            dp[i] = max(not_take, take);
+        }
+        return dp[0];
     }
 };

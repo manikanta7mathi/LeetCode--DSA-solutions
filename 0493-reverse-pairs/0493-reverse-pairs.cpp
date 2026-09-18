@@ -1,46 +1,44 @@
 class Solution {
-
     void merge(vector<int>& nums, int low, int mid, int high)
     {
-        if(low >= high) return;
+        if(low > high) return;
         vector<int> temp;
-        int left = low, right = mid+1;
-        while(left <= mid && right <= high)
+        int l = low, r = mid+1;
+        while(l <= mid && r <= high)
         {
-            if(nums[left] <= nums[right])
+            if(nums[l] <= nums[r])
             {
-                temp.push_back(nums[left++]);
+                temp.push_back(nums[l]);
+                l++;
             }
             else
             {
-                temp.push_back(nums[right++]);
+                temp.push_back(nums[r]);
+                r++;
             }
         }
-        while(left <= mid) temp.push_back(nums[left++]);
-        while(right <= high) temp.push_back(nums[right++]);
+        while(l <= mid) temp.push_back(nums[l++]);
+        while(r <= high) temp.push_back(nums[r++]);
 
         for(int i = low; i <= high; i++)
         {
-            nums[i] = temp[i - low];
+            nums[i] = temp[i-low];
         }
     }
-    
     int countPairs(vector<int>& nums, int low, int mid, int high)
     {
-        int cnt = 0;
-        if(low >= high) return 0;
         int right = mid+1;
-        for(int i = low; i <= mid; i++)
+        int cnt = 0;
+        for(int left = low; left <= mid; left++)
         {
-            while(right <= high && nums[i] > (long long)2 * nums[right])
+            while(right <= high && nums[left] > (long long)2*nums[right])
             {
                 right++;
             }
-            cnt += (right - (mid + 1));
+            cnt += (right - (mid+1));
         }
         return cnt;
     }
-
     int mergeSort(vector<int>& nums, int low, int high)
     {
         int cnt = 0;

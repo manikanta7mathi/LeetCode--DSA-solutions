@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0072-edit-distance) |
+| [0079-word-search](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0079-word-search) |
 | [0161-one-edit-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0161-one-edit-distance) |
 | [0186-reverse-words-in-a-string-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0186-reverse-words-in-a-string-ii) |
 | [0266-palindrome-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0266-palindrome-permutation) |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0498-diagonal-traverse](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0498-diagonal-traverse) |
 | [0661-image-smoother](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0661-image-smoother) |
@@ -343,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0079-word-search) |
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
 | [0269-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0269-alien-dictionary) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
@@ -406,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0077-combinations](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0077-combinations) |
+| [0079-word-search](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0079-word-search) |
 | [0254-factor-combinations](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0254-factor-combinations) |
 ## Simulation
 |  |

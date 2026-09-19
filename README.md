@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0477-total-hamming-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0477-total-hamming-distance) |
 | [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
 | [0908-smallest-range-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0908-smallest-range-i) |
+| [1401-circle-and-rectangle-overlapping](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1492-the-kth-factor-of-n](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1492-the-kth-factor-of-n) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
@@ -539,4 +540,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |
+## Geometry
+|  |
+| ------- |
+| [1401-circle-and-rectangle-overlapping](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 <!---LeetCode Topics End-->

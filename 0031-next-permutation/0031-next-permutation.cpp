@@ -2,28 +2,29 @@ class Solution {
 public:
     void nextPermutation(vector<int>& nums) {
         int n = nums.size();
-        int bpoint = -1;
-        for(int i=n-2;i>=0;i--)
+        int breakPoint = -1;
+        for(int i = n-2; i >= 0; i--)
         {
-            if(nums[i]  < nums[i+1])
+            if(nums[i] < nums[i+1])
             {
-                bpoint = i;
+                breakPoint = i;
                 break;
             }
         }
-        if(bpoint == -1)
+        if(breakPoint == -1)
         {
-            reverse(nums.begin(),nums.end());
+            reverse(nums.begin(), nums.end());
             return;
         }
-        for(int j=n-1;j>=bpoint;j--)
+
+        for(int i = n-1; i >= 0; i--)
         {
-            if(nums[bpoint] < nums[j])
+            if(nums[i] > nums[breakPoint])
             {
-                swap(nums[bpoint],nums[j]);
+                swap(nums[breakPoint], nums[i]);
                 break;
             }
         }
-        reverse(nums.begin()+bpoint+1,nums.end());
+        reverse(nums.begin() + breakPoint + 1, nums.end());
     }
 };

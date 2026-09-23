@@ -1,48 +1,31 @@
 class RandomizedSet {
+    unordered_map<int, int> mpp;
+    vector<int> v;
 public:
-    unordered_set<int> st;
     RandomizedSet() {
-
+        
     }
     
     bool insert(int val) {
-        if(st.empty())
-        {
-            st.insert(val);
-            return true;
-        }
-        else if(st.find(val) == st.end())
-        {
-            st.insert(val);
-            return true;
-        }
-        else
-        {
-            return false;
-        }
+        if(mpp.find(val) != mpp.end()) return false;
+        v.push_back(val);
+        mpp[val] = v.size() - 1;
+        return true;
     }
     
     bool remove(int val) {
-        if(st.empty())
-        {
-            return false;
-        }
-        else if(st.find(val) != st.end())
-        {
-            st.erase(val);
-            return true;
-        }
-        else
-        {
-            return false;
-        }
+        if(mpp.find(val) == mpp.end()) return false;
+        int idx = mpp[val];
+        int lastVal = v.back();
+        mpp[lastVal] = idx;
+        v[idx] = lastVal;
+        v.pop_back();
+        mpp.erase(val);
+        return true;
     }
     
     int getRandom() {
-        auto it = st.begin(); // it points to 1st element
-        // advance(it, 2) -> it moves 2 steps, means it is pointing to 3rd element
-        advance(it, rand() % st.size()); // it is pointing to random element
-        return *it; // *(pointr to random element)
+        return v[rand() % v.size()];
     }
 };
 

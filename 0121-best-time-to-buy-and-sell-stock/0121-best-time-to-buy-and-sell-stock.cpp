@@ -6,8 +6,8 @@ public:
         int mini = prices[0];
         for(int i = 0; i < n; i++)
         {
-            int cost = prices[i] - mini;
-            profit = max(profit, cost);
+            int currentProfit = prices[i] - mini;
+            profit = max(profit, currentProfit);
             mini = min(mini, prices[i]);
         }
         return profit;

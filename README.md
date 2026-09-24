@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0053-maximum-subarray) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0151-reverse-words-in-a-string) |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0055-jump-game) |
@@ -492,10 +495,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0496-next-greater-element-i) |
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0496-next-greater-element-i) |
 ## Union-Find
 |  |

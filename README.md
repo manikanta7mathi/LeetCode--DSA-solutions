@@ -158,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
 | [0170-two-sum-iii-data-structure-design](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0170-two-sum-iii-data-structure-design) |
 | [0266-palindrome-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0266-palindrome-permutation) |
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0146-lru-cache) |
 | [0170-two-sum-iii-data-structure-design](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0170-two-sum-iii-data-structure-design) |
 | [0281-zigzag-iterator](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0281-zigzag-iterator) |
 | [0284-peeking-iterator](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0284-peeking-iterator) |
@@ -445,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0146-lru-cache](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0146-lru-cache) |
 ## Recursion
 |  |
 | ------- |
@@ -588,4 +591,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0239-sliding-window-maximum) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->

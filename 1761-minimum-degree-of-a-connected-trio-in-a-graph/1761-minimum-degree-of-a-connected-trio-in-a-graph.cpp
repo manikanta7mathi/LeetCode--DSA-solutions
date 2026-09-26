@@ -1,7 +1,7 @@
 class Solution {
 public:
     int minTrioDegree(int n, vector<vector<int>>& edges) {
-        vector <set <int>> adj(n+1);
+        vector <unordered_set <int>> adj(n+1);
         vector <int> count (n+1, 0);
         for(auto edge : edges)
         {

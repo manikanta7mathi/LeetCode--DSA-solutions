@@ -441,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0845-longest-mountain-in-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0845-longest-mountain-in-array) |
+| [1761-minimum-degree-of-a-connected-trio-in-a-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1761-minimum-degree-of-a-connected-trio-in-a-graph) |
 | [3044-most-frequent-prime](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3044-most-frequent-prime) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -484,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
 | [0269-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0269-alien-dictionary) |
 | [1192-critical-connections-in-a-network](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1192-critical-connections-in-a-network) |
+| [1761-minimum-degree-of-a-connected-trio-in-a-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1761-minimum-degree-of-a-connected-trio-in-a-graph) |
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2204-distance-to-a-cycle-in-undirected-graph) |
 ## Topological Sort
 |  |

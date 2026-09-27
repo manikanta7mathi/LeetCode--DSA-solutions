@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1092-shortest-common-supersequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1143-longest-common-subsequence) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1392-longest-happy-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1392-longest-happy-prefix) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
@@ -537,6 +538,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [1392-longest-happy-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1392-longest-happy-prefix) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 ## Stack
 |  |
@@ -662,4 +664,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+## Rolling Hash
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1392-longest-happy-prefix) |
+## Hash Function
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1392-longest-happy-prefix) |
+## Z Algorithm
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1392-longest-happy-prefix) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [1392-longest-happy-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1392-longest-happy-prefix) |
 <!---LeetCode Topics End-->

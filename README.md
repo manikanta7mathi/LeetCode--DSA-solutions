@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0128-longest-consecutive-sequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
 | [0170-two-sum-iii-data-structure-design](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0170-two-sum-iii-data-structure-design) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0136-single-number) |
+| [0137-single-number-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0191-number-of-1-bits) |
 | [0266-palindrome-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0266-palindrome-permutation) |
 | [0287-find-the-duplicate-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0287-find-the-duplicate-number) |

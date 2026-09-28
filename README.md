@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0266-palindrome-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0266-palindrome-permutation) |
 | [0305-number-of-islands-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0305-number-of-islands-ii) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
+| [0383-ransom-note](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0383-ransom-note) |
 | [0454-4sum-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0454-4sum-ii) |
 | [0496-next-greater-element-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0186-reverse-words-in-a-string-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0186-reverse-words-in-a-string-ii) |
 | [0266-palindrome-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0266-palindrome-permutation) |
 | [0269-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0269-alien-dictionary) |
+| [0383-ransom-note](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0383-ransom-note) |
 | [0443-string-compression](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0443-string-compression) |
 | [0696-count-binary-substrings](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0696-count-binary-substrings) |
 | [0806-number-of-lines-to-write-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0806-number-of-lines-to-write-string) |
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0383-ransom-note) |
 | [1603-design-parking-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1603-design-parking-system) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2351-first-letter-to-appear-twice](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2351-first-letter-to-appear-twice) |

@@ -399,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0101-symmetric-tree) |
+| [0226-invert-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0226-invert-binary-tree) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -412,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0079-word-search) |
 | [0101-symmetric-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0101-symmetric-tree) |
 | [0200-number-of-islands](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0226-invert-binary-tree) |
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
 | [0269-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0269-alien-dictionary) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
@@ -427,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0101-symmetric-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0101-symmetric-tree) |
 | [0200-number-of-islands](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0226-invert-binary-tree) |
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
 | [0269-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0269-alien-dictionary) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
@@ -439,6 +442,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0101-symmetric-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0101-symmetric-tree) |
+| [0226-invert-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0226-invert-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |

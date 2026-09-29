@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0053-maximum-subarray) |
@@ -495,6 +496,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0077-combinations) |
 | [0079-word-search](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0079-word-search) |

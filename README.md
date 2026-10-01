@@ -405,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
@@ -422,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
 | [0269-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0269-alien-dictionary) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -457,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0226-invert-binary-tree) |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -467,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0230-kth-smallest-element-in-a-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3831-median-of-a-binary-search-tree-level) |
 ## Prefix Sum

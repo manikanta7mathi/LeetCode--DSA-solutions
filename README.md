@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0806-number-of-lines-to-write-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0806-number-of-lines-to-write-string) |
+| [0827-making-a-large-island](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0827-making-a-large-island) |
 | [0845-longest-mountain-in-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0845-longest-mountain-in-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0860-lemonade-change](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0860-lemonade-change) |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0498-diagonal-traverse](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0498-diagonal-traverse) |
 | [0661-image-smoother](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0661-image-smoother) |
+| [0827-making-a-large-island](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0827-making-a-large-island) |
 | [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [3044-most-frequent-prime](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3044-most-frequent-prime) |
@@ -462,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
+| [0827-making-a-large-island](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0827-making-a-large-island) |
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
 | [1192-critical-connections-in-a-network](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1192-critical-connections-in-a-network) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -482,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
+| [0827-making-a-large-island](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0827-making-a-large-island) |
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2204-distance-to-a-cycle-in-undirected-graph) |
@@ -645,6 +649,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0200-number-of-islands) |
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
 | [0305-number-of-islands-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0305-number-of-islands-ii) |
+| [0827-making-a-large-island](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0827-making-a-large-island) |
 ## Game Theory
 |  |
 | ------- |

@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3491-phone-number-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3491-phone-number-prefix) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3731-find-missing-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3731-find-missing-elements) |
 | [3875-construct-uniform-parity-array-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [3044-most-frequent-prime](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3044-most-frequent-prime) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -486,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2204-distance-to-a-cycle-in-undirected-graph) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3831-median-of-a-binary-search-tree-level) |
 ## Breadth-First Search
 |  |
@@ -505,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2204-distance-to-a-cycle-in-undirected-graph) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3831-median-of-a-binary-search-tree-level) |
 | [3902-zigzag-level-sum-of-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3902-zigzag-level-sum-of-binary-tree) |
 ## Binary Tree
@@ -670,6 +674,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
 | [0305-number-of-islands-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0305-number-of-islands-ii) |
 | [0827-making-a-large-island](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0827-making-a-large-island) |
+| [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Game Theory
 |  |
 | ------- |

@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2601-prime-subtraction-operation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2601-prime-subtraction-operation) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3044-most-frequent-prime](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3044-most-frequent-prime) |
 | [3101-count-alternating-subarrays](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3101-count-alternating-subarrays) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2251-number-of-flowers-in-full-bloom](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3491-phone-number-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3491-phone-number-prefix) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3731-find-missing-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3731-find-missing-elements) |
@@ -382,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2719-count-of-integers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2719-count-of-integers) |
 | [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
+| [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3144-minimum-substring-partition-of-equal-character-frequency) |
 | [3290-maximum-multiplication-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3290-maximum-multiplication-score) |
 | [3869-count-fancy-numbers-in-a-range](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3869-count-fancy-numbers-in-a-range) |

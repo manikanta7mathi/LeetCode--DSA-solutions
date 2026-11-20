@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3248-snake-in-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3248-snake-in-matrix) |
 | [3491-phone-number-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3491-phone-number-prefix) |
 | [3941-password-strength](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3941-password-strength) |
+| [4106-find-mismatched-segments-between-two-strings](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Union Find
 |  |
 | ------- |

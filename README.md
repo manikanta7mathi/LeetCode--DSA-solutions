@@ -271,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0072-edit-distance) |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0010-regular-expression-matching](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0010-regular-expression-matching) |
 | [0042-trapping-rain-water](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0053-maximum-subarray) |
@@ -615,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0050-powx-n) |

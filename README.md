@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement) |
 | [4067-longest-subarray-with-restricted-pair-sums](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4067-longest-subarray-with-restricted-pair-sums) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4107-count-valid-suffix-sorts-i) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement) |
 | [4067-longest-subarray-with-restricted-pair-sums](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4067-longest-subarray-with-restricted-pair-sums) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4107-count-valid-suffix-sorts-i) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -408,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4107-count-valid-suffix-sorts-i) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -661,6 +664,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1392-longest-happy-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1392-longest-happy-prefix) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Stack
 |  |
 | ------- |
@@ -701,6 +705,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [4067-longest-subarray-with-restricted-pair-sums](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4067-longest-subarray-with-restricted-pair-sums) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Ordered Set
 |  |
 | ------- |
@@ -795,10 +800,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1392-longest-happy-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1392-longest-happy-prefix) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Hash Function
 |  |
 | ------- |
 | [1392-longest-happy-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1392-longest-happy-prefix) |
+| [4109-count-valid-suffix-sorts-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4109-count-valid-suffix-sorts-ii) |
 ## Z Algorithm
 |  |
 | ------- |

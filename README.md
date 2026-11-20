@@ -301,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3491-phone-number-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3491-phone-number-prefix) |
 | [3941-password-strength](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3941-password-strength) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4106-find-mismatched-segments-between-two-strings) |
+| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
 ## Union Find
 |  |
 | ------- |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3144-minimum-substring-partition-of-equal-character-frequency) |
 | [3290-maximum-multiplication-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3290-maximum-multiplication-score) |
 | [3869-count-fancy-numbers-in-a-range](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3869-count-fancy-numbers-in-a-range) |
+| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -470,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3831-median-of-a-binary-search-tree-level) |
 | [3902-zigzag-level-sum-of-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3902-zigzag-level-sum-of-binary-tree) |
+| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -497,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2204-distance-to-a-cycle-in-undirected-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3831-median-of-a-binary-search-tree-level) |
+| [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
 ## Breadth-First Search
 |  |
 | ------- |

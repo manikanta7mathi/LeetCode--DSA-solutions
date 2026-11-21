@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0088-merge-sorted-array) |
+| [0119-pascals-triangle-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0055-jump-game) |
 | [0072-edit-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0072-edit-distance) |
+| [0119-pascals-triangle-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |

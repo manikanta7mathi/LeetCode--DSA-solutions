@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0170-two-sum-iii-data-structure-design](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0170-two-sum-iii-data-structure-design) |
 | [0266-palindrome-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0266-palindrome-permutation) |
 | [0290-word-pattern](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0290-word-pattern) |
+| [0299-bulls-and-cows](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0299-bulls-and-cows) |
 | [0305-number-of-islands-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0305-number-of-islands-ii) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0383-ransom-note](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0383-ransom-note) |
@@ -302,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0266-palindrome-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0266-palindrome-permutation) |
 | [0269-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0269-alien-dictionary) |
 | [0290-word-pattern](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0290-word-pattern) |
+| [0299-bulls-and-cows](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0383-ransom-note) |
 | [0443-string-compression](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0443-string-compression) |
 | [0696-count-binary-substrings](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0696-count-binary-substrings) |
@@ -438,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
+| [0299-bulls-and-cows](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0383-ransom-note) |
 | [0767-reorganize-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0767-reorganize-string) |
 | [1603-design-parking-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1603-design-parking-system) |

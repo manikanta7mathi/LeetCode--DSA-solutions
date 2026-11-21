@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0806-number-of-lines-to-write-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0806-number-of-lines-to-write-string) |
 | [0827-making-a-large-island](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0827-making-a-large-island) |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0493-reverse-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0493-reverse-pairs) |
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
 | [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |

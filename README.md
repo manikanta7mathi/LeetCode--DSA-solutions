@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3248-snake-in-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3248-snake-in-matrix) |
 | [3290-maximum-multiplication-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3290-maximum-multiplication-score) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3483-unique-3-digit-even-numbers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3483-unique-3-digit-even-numbers) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3044-most-frequent-prime](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3044-most-frequent-prime) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3144-minimum-substring-partition-of-equal-character-frequency) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3731-find-missing-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3731-find-missing-elements) |
@@ -315,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3144-minimum-substring-partition-of-equal-character-frequency) |
 | [3248-snake-in-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3248-snake-in-matrix) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3491-phone-number-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3491-phone-number-prefix) |
 | [3941-password-strength](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3941-password-strength) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4106-find-mismatched-segments-between-two-strings) |
@@ -494,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3831-median-of-a-binary-search-tree-level) |
 | [3902-zigzag-level-sum-of-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3902-zigzag-level-sum-of-binary-tree) |
 | [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
@@ -522,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2204-distance-to-a-cycle-in-undirected-graph) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3831-median-of-a-binary-search-tree-level) |
 | [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |

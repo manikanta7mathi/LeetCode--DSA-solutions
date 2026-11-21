@@ -258,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0493-reverse-pairs) |
 | [0702-search-in-a-sorted-array-of-unknown-size](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0702-search-in-a-sorted-array-of-unknown-size) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0754-reach-a-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0754-reach-a-number) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
 | [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
@@ -348,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0279-perfect-squares](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0279-perfect-squares) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0477-total-hamming-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0477-total-hamming-distance) |
+| [0754-reach-a-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0754-reach-a-number) |
 | [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
 | [0908-smallest-range-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0908-smallest-range-i) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1401-circle-and-rectangle-overlapping) |

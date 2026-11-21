@@ -1,27 +1,29 @@
 class Solution {
 public:
+vector<vector<vector<int>>>dp;
+int solve(vector<int>& num , int idx , bool flag , bool cold){
+    if(idx >= num.size())return 0;
+    if(cold)
+    {
+        return dp[idx][flag][cold]= solve(num , idx+1 , true , false) ;
+    }
+    if(dp[idx][flag][cold] != -1)return dp[idx][flag][cold];
+    if(flag)
+    {
+        int buy = solve(num , idx+1 , false , false) - num[idx];
+        int notbuy = solve(num , idx +1 , true , false);
+        return dp[idx][flag][cold]= max(buy , notbuy);
+    }
+    else
+    {
+        int sell = solve(num , idx+1 , true , true) + num[idx];
+        int hold = solve(num , idx+1 , false , false);
+        return dp[idx][flag][cold]= max(hold , sell);
+    }
+}
     int maxProfit(vector<int>& prices) {
         int n = prices.size();
-        vector<vector<int>> dp(n+2, vector<int>(2, 0));
-        for(int i = 0; i <= 1; i++)
-        {
-            dp[n][i] = 0;
-            dp[n+1][i] = 0;
-        }
-        for(int i = n-1; i >= 0; i--)
-        {
-            for(int buy = 0; buy <= 1; buy++)
-            {
-                if(buy == 1)
-                {
-                    dp[i][buy] = max(-prices[i] + dp[i+1][0], 0 + dp[i+1][1]);
-                }
-                else
-                {
-                    dp[i][buy] = max(prices[i] + dp[i+2][1], 0 + dp[i+1][0]);
-                }
-            }
-        }
-        return dp[0][1];
+        dp.assign(n , vector<vector<int>>(2 , vector<int>(2,-1)));
+        return solve(prices , 0 , true , false);
     }
 };

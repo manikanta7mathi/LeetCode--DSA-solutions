@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0218-the-skyline-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0218-the-skyline-problem) |
 | [0228-summary-ranges](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0239-sliding-window-maximum) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0218-the-skyline-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0218-the-skyline-problem) |
 | [0252-meeting-rooms](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0252-meeting-rooms) |
 | [0253-meeting-rooms-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0253-meeting-rooms-ii) |
 | [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
@@ -444,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0218-the-skyline-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0218-the-skyline-problem) |
 | [0240-search-a-2d-matrix-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0307-range-sum-query-mutable](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0307-range-sum-query-mutable) |
 | [0324-wiggle-sort-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0324-wiggle-sort-ii) |
@@ -487,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0218-the-skyline-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0218-the-skyline-problem) |
 | [0239-sliding-window-maximum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0239-sliding-window-maximum) |
 | [0253-meeting-rooms-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0253-meeting-rooms-ii) |
 | [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
@@ -715,12 +719,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0218-the-skyline-problem) |
 | [0307-range-sum-query-mutable](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0307-range-sum-query-mutable) |
 | [0493-reverse-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0493-reverse-pairs) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Segment Tree
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0218-the-skyline-problem) |
 | [0307-range-sum-query-mutable](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0307-range-sum-query-mutable) |
 | [0493-reverse-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0493-reverse-pairs) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -781,6 +787,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Ordered Set
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0218-the-skyline-problem) |
 | [0493-reverse-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0493-reverse-pairs) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -929,5 +936,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sweep Line
 |  |
 | ------- |
+| [0218-the-skyline-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0218-the-skyline-problem) |
 | [0391-perfect-rectangle](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0391-perfect-rectangle) |
 <!---LeetCode Topics End-->

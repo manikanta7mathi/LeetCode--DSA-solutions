@@ -898,4 +898,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0279-perfect-squares) |
+## Database
+|  |
+| ------- |
+| [0197-rising-temperature](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0197-rising-temperature) |
 <!---LeetCode Topics End-->

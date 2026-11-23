@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0324-wiggle-sort-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0324-wiggle-sort-ii) |
 | [0330-patching-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0330-patching-array) |
+| [0334-increasing-triplet-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -469,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0253-meeting-rooms-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0253-meeting-rooms-ii) |
 | [0324-wiggle-sort-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0324-wiggle-sort-ii) |
 | [0330-patching-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0330-patching-array) |
+| [0334-increasing-triplet-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0455-assign-cookies) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -789,6 +791,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0334-increasing-triplet-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0334-increasing-triplet-subsequence) |
 ## Merge Sort
 |  |
 | ------- |

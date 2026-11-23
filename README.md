@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0454-4sum-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0454-4sum-ii) |
 | [0455-assign-cookies](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0455-assign-cookies) |
+| [0472-concatenated-words](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0472-concatenated-words) |
 | [0477-total-hamming-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0477-total-hamming-distance) |
 | [0485-max-consecutive-ones](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0493-reverse-pairs) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0455-assign-cookies) |
+| [0472-concatenated-words](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0472-concatenated-words) |
 | [0506-relative-ranks](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0506-relative-ranks) |
 | [0767-reorganize-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0767-reorganize-string) |
 | [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0299-bulls-and-cows](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0299-bulls-and-cows) |
 | [0383-ransom-note](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0383-ransom-note) |
 | [0443-string-compression](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0443-string-compression) |
+| [0472-concatenated-words](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0472-concatenated-words) |
 | [0696-count-binary-substrings](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0696-count-binary-substrings) |
 | [0767-reorganize-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0767-reorganize-string) |
 | [0806-number-of-lines-to-write-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0806-number-of-lines-to-write-string) |
@@ -427,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0354-russian-doll-envelopes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0354-russian-doll-envelopes) |
+| [0472-concatenated-words](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0472-concatenated-words) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0845-longest-mountain-in-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0845-longest-mountain-in-array) |
@@ -559,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
 | [0269-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0269-alien-dictionary) |
 | [0365-water-and-jug-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0365-water-and-jug-problem) |
+| [0472-concatenated-words](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0472-concatenated-words) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
@@ -738,6 +743,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0014-longest-common-prefix) |
+| [0472-concatenated-words](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0472-concatenated-words) |
 | [3491-phone-number-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3491-phone-number-prefix) |
 ## String Matching
 |  |

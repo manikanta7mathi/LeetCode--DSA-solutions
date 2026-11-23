@@ -355,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0279-perfect-squares) |
+| [0365-water-and-jug-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0365-water-and-jug-problem) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0477-total-hamming-distance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0477-total-hamming-distance) |
 | [0754-reach-a-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0754-reach-a-number) |
@@ -546,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0230-kth-smallest-element-in-a-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
 | [0269-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0269-alien-dictionary) |
+| [0365-water-and-jug-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0365-water-and-jug-problem) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
@@ -572,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0261-graph-valid-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0261-graph-valid-tree) |
 | [0269-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0269-alien-dictionary) |
 | [0279-perfect-squares](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0279-perfect-squares) |
+| [0365-water-and-jug-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0365-water-and-jug-problem) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
@@ -903,4 +906,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0196-delete-duplicate-emails](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0197-rising-temperature) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->

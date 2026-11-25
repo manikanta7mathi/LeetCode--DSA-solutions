@@ -346,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2166-design-bitset](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2166-design-bitset) |
+| [2167-minimum-time-to-remove-all-cars-containing-illegal-goods](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2167-minimum-time-to-remove-all-cars-containing-illegal-goods) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -450,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
+| [2167-minimum-time-to-remove-all-cars-containing-illegal-goods](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2167-minimum-time-to-remove-all-cars-containing-illegal-goods) |
 | [2719-count-of-integers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2719-count-of-integers) |
 | [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |

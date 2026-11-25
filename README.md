@@ -240,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0767-reorganize-string) |
 | [0953-verifying-an-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1396-design-underground-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1396-design-underground-system) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1912-design-movie-rental-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1912-design-movie-rental-system) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
@@ -338,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1143-longest-common-subsequence) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1392-longest-happy-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1392-longest-happy-prefix) |
+| [1396-design-underground-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1396-design-underground-system) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1592-rearrange-spaces-between-words](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1592-rearrange-spaces-between-words) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -533,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0307-range-sum-query-mutable](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0307-range-sum-query-mutable) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [1352-product-of-the-last-k-numbers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1396-design-underground-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1396-design-underground-system) |
 | [1603-design-parking-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1603-design-parking-system) |
 | [1912-design-movie-rental-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1912-design-movie-rental-system) |
 | [2166-design-bitset](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2166-design-bitset) |

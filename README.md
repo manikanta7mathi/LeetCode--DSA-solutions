@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1912-design-movie-rental-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1912-design-movie-rental-system) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [2166-design-bitset](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2166-design-bitset) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2255-count-prefixes-of-a-given-string) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1912-design-movie-rental-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1912-design-movie-rental-system) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
+| [2166-design-bitset](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2166-design-bitset) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2351-first-letter-to-appear-twice](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -343,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2166-design-bitset](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2166-design-bitset) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -530,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1603-design-parking-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1603-design-parking-system) |
 | [1912-design-movie-rental-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1912-design-movie-rental-system) |
+| [2166-design-bitset](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2166-design-bitset) |
 | [3408-design-task-manager](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3408-design-task-manager) |
 | [3829-design-ride-sharing-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3829-design-ride-sharing-system) |
 ## Iterator

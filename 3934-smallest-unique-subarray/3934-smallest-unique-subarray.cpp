@@ -1,56 +1,76 @@
 class Solution {
-    bool isPossible(int mid, vector<int>& nums)
+public:
+    private:
+    long long modPow(long long base, int exp, long long modulus) 
     {
-        unordered_map<int, int> freq;
-        int n = nums.size();
-        int base = 256;
-        int mod = 1e9 + 7;
-        int h = 1;
-
-        // calculating base^(mid - 1)
-        for(int i = 0; i < mid-1; i++)
+        long long res = 1;
+        while (exp > 0) 
         {
-            h = (1LL * h * base) % mod;
+            if (exp & 1) 
+            {
+                res = res * base % modulus;
+            }
+            base = base * base % modulus;
+            exp >>= 1;
         }
-
-        int wh = 0;
-        // calculate hash of the first window
-        for(int i = 0; i < mid; i++)
-        {
-            wh = (1LL * base * wh + nums[i]) % mod;
-        }
-        freq[wh]++;
-
-        for(int i = 1; i <= n-mid; i++)
-        {
-            wh = (wh - 1LL * nums[i-1] * h) % mod;
-            if(wh < 0) wh += mod;
-            wh = (1LL * wh * base + nums[i + mid - 1]) % mod;
-            freq[wh]++;
-        }
-
-        for(auto & [hashValue, f] : freq)
-        {
-            if(f == 1) return true;
-        }
-        return false;
+        return res;
     }
+
 public:
     int smallestUniqueSubarray(vector<int>& nums) {
-        int n = nums.size();
-        int low = 1, high = n;
-        int ans = n;
-        while(low <= high)
+        int low = 1;
+        int high = nums.size() + 1;
+        int ans = -1;
+
+        const long long base = 100003;
+        const long long modulus = 1000000007;
+
+        while (low < high) 
         {
             int mid = low + (high - low) / 2;
-            if(isPossible(mid, nums))
+            unordered_set<long long> unique;
+            unordered_set<long long> non_unique;
+
+            long long subarray = 0;
+            long long pow1 = modPow(base, mid - 1, modulus);
+
+            for (int i = 0; i + mid <= nums.size(); i++) 
             {
-                ans = mid;
-                high = mid-1;
+                if (i == 0) 
+                {
+                    for (int j = i; j < i + mid; j++) 
+                    {
+                        subarray = (subarray * base + nums[j]) % modulus;
+                    }
+                } 
+                else 
+                {
+                    subarray = (subarray - nums[i - 1] * pow1 % modulus + modulus) % modulus;
+                    subarray = (subarray * base + nums[i + mid - 1]) % modulus;
+                }
+
+                if (non_unique.count(subarray)) 
+                {
+                    continue;
+                } 
+                else if (unique.count(subarray)) 
+                {
+                    unique.erase(subarray);
+                    non_unique.insert(subarray);
+                } 
+                else 
+                {
+                    unique.insert(subarray);
+                }
             }
+            if (!unique.empty()) 
+            {
+                high = mid;
+                ans = mid;
+            } 
             else
             {
-                low = mid+1;
+                low = mid + 1;
             }
         }
         return ans;

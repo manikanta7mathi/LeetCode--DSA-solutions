@@ -238,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
 | [0767-reorganize-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0767-reorganize-string) |
 | [0953-verifying-an-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0953-verifying-an-alien-dictionary) |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1912-design-movie-rental-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1912-design-movie-rental-system) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
@@ -550,6 +551,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0637-average-of-levels-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
@@ -579,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
 | [0827-making-a-large-island](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0827-making-a-large-island) |
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1192-critical-connections-in-a-network](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1192-critical-connections-in-a-network) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
@@ -606,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0690-employee-importance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0690-employee-importance) |
 | [0827-making-a-large-island](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0827-making-a-large-island) |
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2204-distance-to-a-cycle-in-undirected-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -624,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
@@ -967,4 +972,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3934-smallest-unique-subarray) |
+## Binary Lifting
+|  |
+| ------- |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+## DP on Trees
+|  |
+| ------- |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 <!---LeetCode Topics End-->

@@ -19,26 +19,12 @@ public:
 class Solution {
 public:
     Node* connect(Node* root) {
-        if(!root) return nullptr;
+        if(root == nullptr) return nullptr;
 
-        queue<Node*> q;
-        q.push(root);
-        while(!q.empty())
-        {
-            Node* rightNode = nullptr;
-            for(int i = q.size(); i; i--)
-            {
-                auto curr = q.front();
-                q.pop();
-                curr->next = rightNode;
-                rightNode = curr;
-                if(curr->right)
-                {
-                    q.push(curr->right);
-                    q.push(curr->left);
-                }
-            }
-        }
+        if(root->left != nullptr) root->left->next = root->right;
+        if(root->right != nullptr && root->next != nullptr) root->right->next = root->next->left;
+        connect(root->left);
+        connect(root->right);
         return root;
     }
 };

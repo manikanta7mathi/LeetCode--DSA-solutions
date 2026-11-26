@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0290-word-pattern) |
 | [0299-bulls-and-cows](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0299-bulls-and-cows) |
 | [0305-number-of-islands-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0305-number-of-islands-ii) |
+| [0355-design-twitter](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0355-design-twitter) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0383-ransom-note](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0383-ransom-note) |
 | [0391-perfect-rectangle](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0391-perfect-rectangle) |
@@ -523,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0239-sliding-window-maximum) |
 | [0253-meeting-rooms-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0253-meeting-rooms-ii) |
 | [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
+| [0355-design-twitter](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0355-design-twitter) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0506-relative-ranks](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0506-relative-ranks) |
 | [0767-reorganize-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0767-reorganize-string) |
@@ -540,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0284-peeking-iterator](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0284-peeking-iterator) |
 | [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0307-range-sum-query-mutable](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0307-range-sum-query-mutable) |
+| [0355-design-twitter](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0355-design-twitter) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [1352-product-of-the-last-k-numbers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1396-design-underground-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1396-design-underground-system) |
@@ -738,6 +741,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0147-insertion-sort-list](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0147-insertion-sort-list) |
 | [0203-remove-linked-list-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0237-delete-node-in-a-linked-list) |
+| [0355-design-twitter](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0355-design-twitter) |
 ## Recursion
 |  |
 | ------- |

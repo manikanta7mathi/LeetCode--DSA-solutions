@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1176-diet-plan-performance](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1176-diet-plan-performance) |
 | [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
 | [1352-product-of-the-last-k-numbers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0767-reorganize-string) |
 | [0953-verifying-an-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1357-apply-discount-every-n-orders](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1396-design-underground-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1396-design-underground-system) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1912-design-movie-rental-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1912-design-movie-rental-system) |
@@ -558,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0355-design-twitter](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0355-design-twitter) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [1352-product-of-the-last-k-numbers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1396-design-underground-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1396-design-underground-system) |
 | [1603-design-parking-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1603-design-parking-system) |
 | [1912-design-movie-rental-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1912-design-movie-rental-system) |

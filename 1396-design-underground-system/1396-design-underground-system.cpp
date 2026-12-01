@@ -1,25 +1,42 @@
 class UndergroundSystem {
-    unordered_map<int, pair<string, int>> m;
-    unordered_map<string, pair<int, int>> stats;
+    unordered_map<string, pair<long long, int>> stationTimes;
+    unordered_map<int, pair<string, int>> inTransit;
 public:
     UndergroundSystem() {
-        
+        stationTimes.clear();
+        inTransit.clear();
     }
     
     void checkIn(int id, string stationName, int t) {
-        m[id] = {stationName, t};
+        if(inTransit.find(id) != inTransit.end()) return;
+        inTransit[id] = {stationName, t};
     }
     
     void checkOut(int id, string stationName, int t) {
-        auto &[startStation, timeIn] = m[id];
-        auto &[totalDuration, tripsCnt] = stats[startStation + ">" + stationName];
-        totalDuration += t - timeIn;
-        ++tripsCnt;
+        auto &info = inTransit[id];
+        string startStation = info.first;
+        int startTime = info.second;
+        string key = startStation + ":" + stationName;
+        int time = t - startTime;
+
+        if(stationTimes.find(key) != stationTimes.end())
+        {
+            auto &oldTimes = stationTimes[key];
+            oldTimes.first += time;
+            oldTimes.second++;
+        }
+        else
+        {
+            stationTimes[key] = {time, 1};
+        }
+        inTransit.erase(id);
     }
     
     double getAverageTime(string startStation, string endStation) {
-        auto [totalDuration, tripsCnt] = stats[startStation + ">" + endStation];
-        return (double)totalDuration / tripsCnt;
+        string key = startStation + ":" + endStation;
+        auto &info = stationTimes[key];
+        double avg = (double)info.first / (double)info.second;
+        return avg;
     }
 };
 

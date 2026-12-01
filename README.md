@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0324-wiggle-sort-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0324-wiggle-sort-ii) |
 | [0330-patching-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0330-patching-array) |
 | [0334-increasing-triplet-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0334-increasing-triplet-subsequence) |
+| [0347-top-k-frequent-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0354-russian-doll-envelopes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0253-meeting-rooms-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0253-meeting-rooms-ii) |
 | [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0324-wiggle-sort-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0324-wiggle-sort-ii) |
+| [0347-top-k-frequent-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0354-russian-doll-envelopes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0354-russian-doll-envelopes) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0290-word-pattern) |
 | [0299-bulls-and-cows](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0299-bulls-and-cows) |
 | [0305-number-of-islands-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0305-number-of-islands-ii) |
+| [0347-top-k-frequent-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0355-design-twitter) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0383-ransom-note](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0383-ransom-note) |
@@ -490,12 +493,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0307-range-sum-query-mutable](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0307-range-sum-query-mutable) |
 | [0324-wiggle-sort-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0324-wiggle-sort-ii) |
+| [0347-top-k-frequent-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0493-reverse-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0493-reverse-pairs) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
 | [0299-bulls-and-cows](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0299-bulls-and-cows) |
+| [0347-top-k-frequent-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0383-ransom-note) |
 | [0767-reorganize-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0767-reorganize-string) |
 | [1603-design-parking-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1603-design-parking-system) |
@@ -538,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0239-sliding-window-maximum) |
 | [0253-meeting-rooms-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0253-meeting-rooms-ii) |
 | [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
+| [0347-top-k-frequent-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0355-design-twitter) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0506-relative-ranks](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0506-relative-ranks) |
@@ -964,6 +970,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0324-wiggle-sort-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0324-wiggle-sort-ii) |
+| [0347-top-k-frequent-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Ternary Search
 |  |
 | ------- |
@@ -1050,4 +1057,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->

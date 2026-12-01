@@ -238,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0169-majority-element) |
 | [0170-two-sum-iii-data-structure-design](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0170-two-sum-iii-data-structure-design) |
+| [0264-ugly-number-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0264-ugly-number-ii) |
 | [0266-palindrome-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0266-palindrome-permutation) |
 | [0290-word-pattern](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0290-word-pattern) |
 | [0299-bulls-and-cows](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0299-bulls-and-cows) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0189-rotate-array) |
+| [0264-ugly-number-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0279-perfect-squares) |
 | [0365-water-and-jug-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0365-water-and-jug-problem) |
 | [0380-insert-delete-getrandom-o1](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0380-insert-delete-getrandom-o1) |
@@ -461,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0213-house-robber-ii) |
+| [0264-ugly-number-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
@@ -544,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0218-the-skyline-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0218-the-skyline-problem) |
 | [0239-sliding-window-maximum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0239-sliding-window-maximum) |
 | [0253-meeting-rooms-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0253-meeting-rooms-ii) |
+| [0264-ugly-number-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0264-ugly-number-ii) |
 | [0295-find-median-from-data-stream](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0355-design-twitter) |

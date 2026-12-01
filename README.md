@@ -301,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0882-peak-index-in-a-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0882-peak-index-in-a-mountain-array) |
 | [1099-two-sum-less-than-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1099-two-sum-less-than-k) |
+| [1201-ugly-number-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1201-ugly-number-iii) |
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2563-count-the-number-of-fair-pairs) |
@@ -402,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0754-reach-a-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0754-reach-a-number) |
 | [0877-stone-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0877-stone-game) |
 | [0908-smallest-range-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0908-smallest-range-i) |
+| [1201-ugly-number-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1492-the-kth-factor-of-n](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1492-the-kth-factor-of-n) |
@@ -707,6 +709,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1201-ugly-number-iii) |
 | [1492-the-kth-factor-of-n](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1492-the-kth-factor-of-n) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -893,6 +896,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1201-ugly-number-iii) |
 | [2930-number-of-strings-which-can-be-rearranged-to-contain-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2930-number-of-strings-which-can-be-rearranged-to-contain-substring) |
 ## Longest Common Subsequence
 |  |
@@ -1028,10 +1032,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0365-water-and-jug-problem) |
+| [1201-ugly-number-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0365-water-and-jug-problem) |
+| [1201-ugly-number-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1201-ugly-number-iii) |
 ## Extended Euclidean Algorithm
 |  |
 | ------- |
@@ -1061,4 +1067,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0347-top-k-frequent-elements) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->

@@ -1,5 +1,4 @@
 # Write your MySQL query statement below
-SELECT w1.id FROM Weather w1
-JOIN Weather w2
-ON DATEDIFF(w1.recordDate, w2.recordDate) = 1
-WHERE w1.temperature > w2.temperature;
+select today.id from weather yesterday cross join weather today 
+where datediff(today.recordDate, yesterday.recordDate) = 1 
+and today.temperature > yesterday.temperature;

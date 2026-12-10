@@ -1055,6 +1055,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0619-biggest-single-number](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0619-biggest-single-number) |
 | [0620-not-boring-movies](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0627-swap-sex-of-employees) |
+| [1251-average-selling-price](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1251-average-selling-price) |
 | [1484-group-sold-products-by-the-date](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1484-group-sold-products-by-the-date) |
 | [3436-find-valid-emails](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3436-find-valid-emails) |
 ## Bézout's Lemma

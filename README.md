@@ -1058,6 +1058,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1211-queries-quality-and-percentage](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1251-average-selling-price) |
 | [1484-group-sold-products-by-the-date](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1484-group-sold-products-by-the-date) |
+| [1757-recyclable-and-low-fat-products](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1757-recyclable-and-low-fat-products) |
 | [3436-find-valid-emails](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3436-find-valid-emails) |
 ## Bézout's Lemma
 |  |

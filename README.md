@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2255-count-prefixes-of-a-given-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2256-minimum-average-difference](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2256-minimum-average-difference) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2257-count-unguarded-cells-in-the-grid) |
+| [2295-replace-elements-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2166-design-bitset](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2166-design-bitset) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
+| [2295-replace-elements-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2351-first-letter-to-appear-twice](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2521-distinct-prime-factors-of-product-of-array) |
@@ -755,6 +757,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1603-design-parking-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1603-design-parking-system) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2257-count-unguarded-cells-in-the-grid) |
+| [2295-replace-elements-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3248-snake-in-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3248-snake-in-matrix) |
 | [3360-stone-removal-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3360-stone-removal-game) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |

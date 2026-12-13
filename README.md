@@ -368,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1592-rearrange-spaces-between-words](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1592-rearrange-spaces-between-words) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1844-replace-all-digits-with-characters](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |

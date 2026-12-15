@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1912-design-movie-rental-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1912-design-movie-rental-system) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [1992-find-all-groups-of-farmland](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2166-design-bitset](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2166-design-bitset) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
@@ -450,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0661-image-smoother](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0661-image-smoother) |
 | [0827-making-a-large-island](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0827-making-a-large-island) |
 | [1301-number-of-paths-with-max-score](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1301-number-of-paths-with-max-score) |
+| [1992-find-all-groups-of-farmland](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2257-count-unguarded-cells-in-the-grid](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2257-count-unguarded-cells-in-the-grid) |
 | [3044-most-frequent-prime](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3044-most-frequent-prime) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -648,6 +650,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1530-number-of-good-leaf-nodes-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1530-number-of-good-leaf-nodes-pairs) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [1992-find-all-groups-of-farmland](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2204-distance-to-a-cycle-in-undirected-graph) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -675,6 +678,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0993-cousins-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0993-cousins-in-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2204-distance-to-a-cycle-in-undirected-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3831-median-of-a-binary-search-tree-level](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3831-median-of-a-binary-search-tree-level) |

@@ -224,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3491-phone-number-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3491-phone-number-prefix) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3731-find-missing-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3731-find-missing-elements) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3408-design-task-manager](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3408-design-task-manager) |
 | [3483-unique-3-digit-even-numbers](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3731-find-missing-elements](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3731-find-missing-elements) |
 | [3829-design-ride-sharing-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3829-design-ride-sharing-system) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3248-snake-in-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3248-snake-in-matrix) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3491-phone-number-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3491-phone-number-prefix) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3941-password-strength](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3941-password-strength) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4106-find-mismatched-segments-between-two-strings) |
@@ -527,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3044-most-frequent-prime](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3044-most-frequent-prime) |
 | [3144-minimum-substring-partition-of-equal-character-frequency](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3144-minimum-substring-partition-of-equal-character-frequency) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4107-count-valid-suffix-sorts-i) |
@@ -552,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2429-minimize-xor](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2429-minimize-xor) |
 | [2601-prime-subtraction-operation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2601-prime-subtraction-operation) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)

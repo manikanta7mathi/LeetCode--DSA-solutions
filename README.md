@@ -395,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3491-phone-number-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3491-phone-number-prefix) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3941-password-strength) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4106-find-mismatched-segments-between-two-strings) |
 | [4108-minimum-cost-to-make-red-nodes-connected](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4108-minimum-cost-to-make-red-nodes-connected) |
@@ -442,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3869-count-fancy-numbers-in-a-range](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3869-count-fancy-numbers-in-a-range) |
 | [3870-count-commas-in-range](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3894-traffic-signal-color) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 ## Matrix
 |  |
@@ -773,6 +775,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3248-snake-in-matrix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3248-snake-in-matrix) |
 | [3360-stone-removal-game](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3894-traffic-signal-color) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Linked List
 |  |

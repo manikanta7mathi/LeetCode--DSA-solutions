@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4061-minimum-queen-moves-to-reach-target) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 | [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement) |
@@ -734,6 +735,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3364-minimum-positive-sum-subarray) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Number Theory
 |  |
 | ------- |

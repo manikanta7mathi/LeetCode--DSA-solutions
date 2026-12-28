@@ -1108,6 +1108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1934-confirmation-rate](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1934-confirmation-rate) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 | [3220-odd-and-even-transactions](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3220-odd-and-even-transactions) |
+| [3374-first-letter-capitalization-ii](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3374-first-letter-capitalization-ii) |
 | [3421-find-students-who-improved](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3421-find-students-who-improved) |
 | [3436-find-valid-emails](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3436-find-valid-emails) |
 | [3475-dna-pattern-recognition](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3475-dna-pattern-recognition) |

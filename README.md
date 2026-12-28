@@ -1110,6 +1110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3220-odd-and-even-transactions](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3220-odd-and-even-transactions) |
 | [3421-find-students-who-improved](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3421-find-students-who-improved) |
 | [3436-find-valid-emails](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3436-find-valid-emails) |
+| [3564-seasonal-sales-analysis](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3564-seasonal-sales-analysis) |
 ## Bézout's Lemma
 |  |
 | ------- |

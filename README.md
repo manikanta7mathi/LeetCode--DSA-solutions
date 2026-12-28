@@ -1114,6 +1114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3497-analyze-subscription-conversion](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3497-analyze-subscription-conversion) |
 | [3521-find-product-recommendation-pairs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3521-find-product-recommendation-pairs) |
 | [3564-seasonal-sales-analysis](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3564-seasonal-sales-analysis) |
+| [3586-find-covid-recovery-patients](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3586-find-covid-recovery-patients) |
 ## Bézout's Lemma
 |  |
 | ------- |

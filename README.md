@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2166-design-bitset](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2166-design-bitset) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1912-design-movie-rental-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1912-design-movie-rental-system) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2166-design-bitset](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2166-design-bitset) |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2251-number-of-flowers-in-full-bloom) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2166-design-bitset](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2166-design-bitset) |
@@ -529,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0383-ransom-note) |
 | [0767-reorganize-string](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0767-reorganize-string) |
 | [1603-design-parking-system](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1603-design-parking-system) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2351-first-letter-to-appear-twice](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2351-first-letter-to-appear-twice) |
 | [3044-most-frequent-prime](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/3044-most-frequent-prime) |

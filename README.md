@@ -836,6 +836,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0269-alien-dictionary](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/0269-alien-dictionary) |
 | [1192-critical-connections-in-a-network](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1192-critical-connections-in-a-network) |
 | [1761-minimum-degree-of-a-connected-trio-in-a-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1761-minimum-degree-of-a-connected-trio-in-a-graph) |
+| [1791-find-center-of-star-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/1791-find-center-of-star-graph) |
 | [2204-distance-to-a-cycle-in-undirected-graph](https://github.com/manikanta7mathi/LeetCode--DSA-solutions/tree/master/2204-distance-to-a-cycle-in-undirected-graph) |
 ## Topological Sort
 |  |
